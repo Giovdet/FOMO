@@ -412,6 +412,30 @@ Vincoli: niente prezzi, recensioni, certificazioni o parole generiche come "eco"
 </footer>
 
 <script>
+  // Ritaglia i margini bianchi del logo e rende trasparente lo sfondo
+  function trimLogo(img){
+    if (img.dataset.trimmed) return;
+    if (!img.complete || !img.naturalWidth) { img.addEventListener('load', () => trimLogo(img), { once: true }); return; }
+    try {
+      const c = document.createElement('canvas'); c.width = img.naturalWidth; c.height = img.naturalHeight;
+      const x = c.getContext('2d'); x.drawImage(img, 0, 0);
+      const data = x.getImageData(0, 0, c.width, c.height), d = data.data;
+      let minX = c.width, minY = c.height, maxX = 0, maxY = 0;
+      for (let y = 0; y < c.height; y++) for (let X = 0; X < c.width; X++) {
+        const k = (y * c.width + X) * 4;
+        if (d[k] > 240 && d[k+1] > 240 && d[k+2] > 240) { d[k+3] = 0; continue; }
+        if (d[k+3] > 20) { if (X < minX) minX = X; if (X > maxX) maxX = X; if (y < minY) minY = y; if (y > maxY) maxY = y; }
+      }
+      if (maxX <= minX || maxY <= minY) return;
+      x.putImageData(data, 0, 0);
+      const pad = 6, w = maxX - minX + 1 + pad * 2, h = maxY - minY + 1 + pad * 2;
+      const o = document.createElement('canvas'); o.width = w; o.height = h;
+      o.getContext('2d').drawImage(c, minX - pad, minY - pad, w, h, 0, 0, w, h);
+      img.dataset.trimmed = '1'; img.src = o.toDataURL('image/png');
+    } catch (e) {}
+  }
+  document.querySelectorAll('.logo img').forEach(trimLogo);
+
   // Comparsa delle sezioni allo scorrimento
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
