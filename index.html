@@ -8,20 +8,20 @@
 <meta name="description" content="FOMO, Fear Of Missing Ourselves: T-shirt e felpe essenziali per chi non vuole perdere sé stesso per inseguire un trend.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --white:#FFFFFF; --soft:#F2F2F0; --mid:#8A8A8A; --ink:#1A1A1A; --line:#E3E3E0;
     --orange:#F07A1A; --orange-dark:#D9660B;
     --radius:28px; --max:1180px;
-    --display:'Nunito','Arial Rounded MT Bold','Helvetica Neue',Arial,sans-serif;
+    --display:'Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
   img{max-width:100%;display:block}
   a{color:inherit;text-decoration:none}
-  h1,h2,h3,.display{font-family:var(--display);font-weight:900;letter-spacing:-.02em;line-height:1.05}
+  h1,h2,h3,.display{font-family:var(--display);font-weight:800;letter-spacing:-.03em;line-height:1.1}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
   section{padding:110px 0}
   .eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);margin-bottom:14px}
@@ -29,9 +29,9 @@
 
   /* Navigazione */
   header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;gap:36px;height:84px}
-  .logo img{height:46px;width:auto}
-  .logo .wordmark{font-family:var(--display);font-weight:900;font-size:1.9rem;color:#9A9A9A;letter-spacing:.02em}
+  .nav{display:flex;align-items:center;gap:40px;height:104px}
+  .logo img{height:72px;width:auto}
+  .logo .wordmark{font-family:var(--display);font-weight:800;font-size:2.6rem;color:#9A9A9A;letter-spacing:.02em}
   .nav ul{display:flex;gap:28px;list-style:none;font-size:.95rem}
   .nav ul a:hover{color:var(--orange)}
   .btn{display:inline-flex;align-items:center;gap:10px;background:var(--orange);color:#fff;font-weight:700;font-family:var(--display);font-size:1.05rem;padding:15px 28px;border-radius:999px;border:0;cursor:pointer;transition:background .2s, transform .2s}
@@ -44,10 +44,10 @@
   .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
   .hero .photo{border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
   .hero .photo img{width:100%;height:auto}
-  .hero h1{font-size:clamp(3.4rem,8vw,7rem)}
+  .hero h1{font-size:clamp(2.3rem,4.4vw,3.6rem);margin-bottom:4px}
   .hero p.sub{font-size:clamp(1.1rem,2.2vw,1.45rem);max-width:560px;margin:18px 0 34px;color:#D8D8D8}
   .manifesto{display:inline-block;border-top:1px solid rgba(255,255,255,.25);padding-top:20px;font-size:1.05rem;color:#BDBDBD}
-  .manifesto strong{font-family:var(--display);font-weight:900;color:#fff;font-size:1.3rem;display:block}
+  .manifesto strong{font-family:var(--display);font-weight:800;color:#fff;font-size:1.3rem;display:block}
   .scroll-hint{display:inline-flex;margin-top:34px;font-size:.9rem;color:#AAA;align-items:center;gap:8px}
   .scroll-hint span{display:inline-block;animation:bob 1.8s ease-in-out infinite}
 
@@ -58,7 +58,7 @@
   .elia:hover{animation:wave .9s ease-in-out}
   .bubble{position:relative;background:#fff;border:2px solid var(--ink);border-radius:26px;padding:26px 30px;font-size:1.15rem;line-height:1.55;box-shadow:6px 6px 0 var(--ink)}
   .bubble::before{content:"";position:absolute;left:-16px;top:46px;width:26px;height:26px;background:#fff;border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg)}
-  .bubble strong{font-family:var(--display);font-weight:900;font-size:1.5rem;display:block;margin-bottom:6px}
+  .bubble strong{font-family:var(--display);font-weight:800;font-size:1.5rem;display:block;margin-bottom:6px}
 
   .intro{background:var(--soft)}
   .intro .grid{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center}
@@ -72,7 +72,7 @@
   .chapter:last-child{margin-bottom:0}
   .chapter .dot{position:absolute;left:10px;top:50%;width:28px;height:28px;border-radius:50%;background:#fff;border:3px solid var(--ink);transform:translateY(-50%)}
   .chapter:last-child .dot{background:var(--orange);border-color:var(--orange)}
-  .chapter .num{font-family:var(--display);font-weight:900;color:var(--mid);font-size:.95rem}
+  .chapter .num{font-family:var(--display);font-weight:800;color:var(--mid);font-size:.95rem}
   .chapter h3{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:6px 0 14px}
   .chapter p{color:#444;font-size:1.08rem;max-width:460px}
   .chapter .media{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:var(--soft)}
@@ -86,7 +86,7 @@
   .rimetto .photo{border-radius:var(--radius);overflow:hidden}
   .rimetto h2{font-size:clamp(2.4rem,5vw,4rem);margin-bottom:22px}
   .rimetto p{color:#CFCFCF;font-size:1.1rem;margin-bottom:26px}
-  .quote{font-family:var(--display);font-weight:900;font-size:1.5rem;border-left:4px solid var(--orange);padding-left:18px}
+  .quote{font-family:var(--display);font-weight:800;font-size:1.5rem;border-left:4px solid var(--orange);padding-left:18px}
   .wall{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:64px}
   .wall div{aspect-ratio:3/4;border-radius:18px;border:1.5px dashed #555;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.8rem;color:#9A9A9A;text-align:center;padding:10px}
   .wall .tag{font-size:.95rem;margin-top:4px}
@@ -99,7 +99,7 @@
   .card .icon{width:52px;height:52px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:22px}
   .card h3{font-size:1.45rem;margin-bottom:10px}
   .card p{color:#555;font-size:.98rem}
-  .statement{background:var(--soft);border-radius:var(--radius);padding:44px;text-align:center;font-family:var(--display);font-weight:900;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.25}
+  .statement{background:var(--soft);border-radius:var(--radius);padding:44px;text-align:center;font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.25}
   .statement span{color:var(--orange)}
 
   /* Pop-up */
@@ -154,8 +154,9 @@
   /* Responsive */
   @media (max-width:980px){
     .nav ul{display:none}
-    .nav ul.open{display:flex;flex-direction:column;position:absolute;top:84px;left:0;right:0;background:#fff;padding:20px 28px;border-bottom:1px solid var(--line)}
+    .nav ul.open{display:flex;flex-direction:column;position:absolute;top:104px;left:0;right:0;background:#fff;padding:20px 28px;border-bottom:1px solid var(--line)}
     .menu-toggle{display:block}
+    .logo img{height:56px}
     .nav .btn{display:none}
     .intro .grid,.rimetto .grid,.popup .box,.hero .wrap{grid-template-columns:1fr;text-align:left}
     .intro .elia,.popup .elia{max-width:200px}
