@@ -87,25 +87,18 @@
   .rimetto h2{font-size:clamp(2.4rem,5vw,4rem);margin-bottom:22px}
   .rimetto p{color:#CFCFCF;font-size:1.1rem;margin-bottom:26px}
   .quote{font-family:var(--display);font-weight:800;font-size:1.5rem;border-left:4px solid var(--orange);padding-left:18px}
-  .wall{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:64px}
-  .wall div{aspect-ratio:3/4;border-radius:18px;border:1.5px dashed #555;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.8rem;color:#9A9A9A;text-align:center;padding:10px}
-  .wall .tag{font-size:.95rem;margin-top:4px}
-
-  /* I capi */
-  .capi h2{font-size:clamp(2.2rem,4.5vw,3.2rem);max-width:720px;margin-bottom:12px}
-  .capi p.lead{color:#555;max-width:640px;margin-bottom:40px}
-  .capi .banner{border-radius:var(--radius);overflow:hidden;margin-bottom:44px;position:relative}
-  .capi .banner img{width:100%;aspect-ratio:16/7;object-fit:cover}
-  .capi .banner span{position:absolute;left:24px;bottom:22px;background:rgba(255,255,255,.92);border-radius:999px;padding:10px 18px;font-weight:700;font-size:.95rem}
-  .products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .product{background:var(--soft);border-radius:var(--radius);overflow:hidden;transition:transform .25s}
-  .product:hover{transform:translateY(-6px)}
-  .product img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
-  .product div{padding:20px 22px 24px}
-  .product h3{font-size:1.25rem;margin-bottom:6px}
-  .product p{color:#555;font-size:.95rem}
-  @media (max-width:980px){.products{grid-template-columns:1fr 1fr}}
-  @media (max-width:560px){.products{grid-template-columns:1fr}.capi .banner img{aspect-ratio:4/3}}
+  .wall-head{margin-top:72px;margin-bottom:24px}
+  .wall-head h3{font-size:clamp(1.6rem,3vw,2.2rem);color:#fff}
+  .wall-head p{margin:8px 0 0;font-size:1rem}
+  .wall{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .wall figure{margin:0;background:#232323;border-radius:18px;overflow:hidden;transition:transform .25s}
+  .wall figure:hover{transform:translateY(-6px)}
+  .wall img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;display:block}
+  .wall figcaption{padding:16px 18px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .wall figcaption strong{font-family:var(--display);font-size:1.05rem;color:#fff}
+  .wall .tag{font-size:.9rem;color:var(--orange);font-weight:700;white-space:nowrap}
+  .chapter .media.wide{aspect-ratio:auto;background:none}
+  .chapter .media.wide img{height:auto}
 
   /* Chi è FOMO */
   .about h2{font-size:clamp(2.4rem,5vw,3.6rem);max-width:720px}
@@ -180,7 +173,7 @@
     .chapter{grid-template-columns:1fr;gap:22px}
     .chapter:nth-child(even) .media{order:0}
     .cards{grid-template-columns:1fr 1fr}
-    .wall{grid-template-columns:repeat(3,1fr)}
+    .wall{grid-template-columns:repeat(2,1fr)}
     .popup .box{padding:36px 26px}
     section{padding:80px 0}
   }
@@ -202,7 +195,6 @@
     <ul id="menu">
       <li><a href="#storia">La storia</a></li>
       <li><a href="#larimetto">#LaRimetto</a></li>
-      <li><a href="#i-capi">I capi</a></li>
       <li><a href="#chi-e-fomo">Chi è FOMO</a></li>
       <li><a href="#dietro-le-quinte">Dietro le quinte</a></li>
     </ul>
@@ -279,7 +271,7 @@
             <h3>Stessa maglia. Nuova foto.</h3>
             <p>Esco così. Quando arriva il momento della foto di gruppo, non mi nascondo.</p>
           </div>
-          <div class="media"><img src="arrivo-amici.jpg" alt="Elia ride con gli amici seduti nel bagagliaio di un'auto al tramonto" loading="lazy" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>Elia arriva dagli amici<br><small>immagine in arrivo</small></div>'"></div>
+          <div class="media wide"><img src="capitolo3.jpg" alt="A sinistra Elia allo specchio con la T-shirt bianca FOMO; a destra la stessa maglia la sera in piazza a Vicenza, mentre ride con tre amici" loading="lazy"></div>
         </article>
 
         <article class="chapter reveal">
@@ -307,31 +299,14 @@
           <p class="quote">Non perdere te stesso per non perdere un trend.</p>
         </div>
       </div>
-      <div class="wall reveal" aria-label="Anteprima degli abbinamenti della community">
-        <div>Il tuo abbinamento qui<span class="tag">#LaRimetto</span></div>
-        <div>Il tuo abbinamento qui<span class="tag">#LaRimetto</span></div>
-        <div>Il tuo abbinamento qui<span class="tag">#LaRimetto</span></div>
-        <div>Il tuo abbinamento qui<span class="tag">#LaRimetto</span></div>
-        <div>Il tuo abbinamento qui<span class="tag">#LaRimetto</span></div>
-        <div>Il tuo abbinamento qui<span class="tag">#LaRimetto</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- I capi -->
-  <section class="capi" id="i-capi">
-    <div class="wrap">
-      <span class="eyebrow reveal">I capi</span>
-      <h2 class="reveal">La prima collezione.</h2>
-      <p class="lead reveal">Linee essenziali in nero, grigio e bianco, con il logo FOMO grigio a lettere arrotondate. Fatti per stare bene con quello che hai già nell'armadio.</p>
-      <div class="banner reveal"><img src="unboxing.jpg" alt="Elia apre una scatola di cartone con il logo FOMO e tira fuori una felpa nera" loading="lazy"><span>Arriva così: in una scatola di cartone</span></div>
-      <div class="products">
-        <article class="product reveal"><img src="capo-tshirt-bianca.jpg" alt="T-shirt bianca FOMO appesa a una gruccia di legno" loading="lazy"><div><h3>T-shirt bianca</h3><p>Taglio ampio e logo piccolo sul petto. La maglia da rimettere ogni sabato.</p></div></article>
-        <article class="product reveal"><img src="capo-tshirt-nera.jpg" alt="T-shirt nera FOMO appesa a una gruccia di legno" loading="lazy"><div><h3>T-shirt nera</h3><p>Stesso taglio, versione scura: va con i jeans e con tutto il resto.</p></div></article>
-        <article class="product reveal"><img src="capo-felpa-bianca.jpg" alt="Felpa con cappuccio bianca FOMO con logo grande al centro" loading="lazy"><div><h3>Felpa con cappuccio bianca</h3><p>Logo grande al centro e tasca a marsupio, per le sere più fresche.</p></div></article>
-        <article class="product reveal"><img src="capo-felpa-nera.jpg" alt="Felpa con cappuccio nera FOMO appesa a una gruccia" loading="lazy"><div><h3>Felpa con cappuccio nera</h3><p>La felpa di sempre, con il logo grigio che si nota senza urlare.</p></div></article>
-        <article class="product reveal"><img src="capo-giacca-nera.jpg" alt="Giacca a vento nera FOMO con cappuccio e logo sul petto" loading="lazy"><div><h3>Giacca a vento nera</h3><p>Cappuccio, zip e tasche laterali. Da mettere sopra a tutto.</p></div></article>
-        <article class="product reveal"><img src="capo-berretto.jpg" alt="Berretto a coste grigio scuro con logo FOMO" loading="lazy"><div><h3>Berretto a coste</h3><p>Grigio scuro, con il logo in rilievo sul risvolto.</p></div></article>
+      <div class="wall-head reveal"><h3>I capi da rimettere.</h3><p>Pochi pezzi in nero, grigio e bianco, fatti per stare bene con quello che hai già nell'armadio.</p></div>
+      <div class="wall reveal" aria-label="I capi FOMO">
+        <figure><img src="capo-tshirt-bianca.jpg" alt="T-shirt bianca FOMO appesa a una gruccia di legno" loading="lazy"><figcaption><strong>T-shirt bianca</strong><span class="tag">#LaRimetto</span></figcaption></figure>
+        <figure><img src="capo-tshirt-nera.jpg" alt="T-shirt nera FOMO appesa a una gruccia di legno" loading="lazy"><figcaption><strong>T-shirt nera</strong><span class="tag">#LaRimetto</span></figcaption></figure>
+        <figure><img src="capo-felpa-bianca.jpg" alt="Felpa con cappuccio bianca FOMO con logo grande al centro" loading="lazy"><figcaption><strong>Felpa bianca</strong><span class="tag">#LaRimetto</span></figcaption></figure>
+        <figure><img src="capo-felpa-nera.jpg" alt="Felpa con cappuccio nera FOMO appesa a una gruccia" loading="lazy"><figcaption><strong>Felpa nera</strong><span class="tag">#LaRimetto</span></figcaption></figure>
+        <figure><img src="capo-giacca-nera.jpg" alt="Giacca a vento nera FOMO con cappuccio e logo sul petto" loading="lazy"><figcaption><strong>Giacca a vento nera</strong><span class="tag">#LaRimetto</span></figcaption></figure>
+        <figure><img src="capo-berretto.jpg" alt="Berretto a coste grigio scuro con logo FOMO" loading="lazy"><figcaption><strong>Berretto a coste</strong><span class="tag">#LaRimetto</span></figcaption></figure>
       </div>
     </div>
   </section>
