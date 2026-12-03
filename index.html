@@ -91,6 +91,22 @@
   .wall div{aspect-ratio:3/4;border-radius:18px;border:1.5px dashed #555;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.8rem;color:#9A9A9A;text-align:center;padding:10px}
   .wall .tag{font-size:.95rem;margin-top:4px}
 
+  /* I capi */
+  .capi h2{font-size:clamp(2.2rem,4.5vw,3.2rem);max-width:720px;margin-bottom:12px}
+  .capi p.lead{color:#555;max-width:640px;margin-bottom:40px}
+  .capi .banner{border-radius:var(--radius);overflow:hidden;margin-bottom:44px;position:relative}
+  .capi .banner img{width:100%;aspect-ratio:16/7;object-fit:cover}
+  .capi .banner span{position:absolute;left:24px;bottom:22px;background:rgba(255,255,255,.92);border-radius:999px;padding:10px 18px;font-weight:700;font-size:.95rem}
+  .products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .product{background:var(--soft);border-radius:var(--radius);overflow:hidden;transition:transform .25s}
+  .product:hover{transform:translateY(-6px)}
+  .product img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
+  .product div{padding:20px 22px 24px}
+  .product h3{font-size:1.25rem;margin-bottom:6px}
+  .product p{color:#555;font-size:.95rem}
+  @media (max-width:980px){.products{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.products{grid-template-columns:1fr}.capi .banner img{aspect-ratio:4/3}}
+
   /* Chi è FOMO */
   .about h2{font-size:clamp(2.4rem,5vw,3.6rem);max-width:720px}
   .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:50px 0 60px}
@@ -186,6 +202,7 @@
     <ul id="menu">
       <li><a href="#storia">La storia</a></li>
       <li><a href="#larimetto">#LaRimetto</a></li>
+      <li><a href="#i-capi">I capi</a></li>
       <li><a href="#chi-e-fomo">Chi è FOMO</a></li>
       <li><a href="#dietro-le-quinte">Dietro le quinte</a></li>
     </ul>
@@ -208,7 +225,7 @@
         </div>
         <div><a href="#ciao" class="scroll-hint">Scorri <span aria-hidden="true">↓</span></a></div>
       </div>
-      <div class="photo reveal"><img src="mondo-ordinario.png" alt="Un ragazzo seduto sul letto il sabato sera guarda sul telefono la foto di gruppo della settimana prima, circondato da vestiti scartati"></div>
+      <div class="photo reveal"><img src="apertura.jpg" alt="Elia seduto sul letto il sabato sera guarda il telefono; accanto a lui la foto di gruppo di sabato scorso e una T-shirt da 14,99 euro"></div>
     </div>
   </section>
 
@@ -242,7 +259,7 @@
             <h3>Di nuovo quella?</h3>
             <p>Prendo la mia T-shirt preferita. Poi ricompare la foto di sabato scorso: avevo proprio quella. La rimetto nell'armadio.</p>
           </div>
-          <div class="media"><img src="mondo-ordinario.png" alt="Elia sul letto guarda il telefono, indeciso su cosa mettersi"></div>
+          <div class="media"><img src="capitolo1.jpg" alt="Elia sul letto con la T-shirt bianca guarda il telefono, indeciso su cosa mettersi" loading="lazy"></div>
         </article>
 
         <article class="chapter reveal">
@@ -252,7 +269,7 @@
             <h3>Una T-shirt, due serate</h3>
             <p>In un post di FOMO ritrovo la mia stessa maglia, indossata da persone diverse con i vestiti che hanno già. Provo la giacca di jeans, mi guardo allo specchio. Com'era, mi stava meglio.</p>
           </div>
-          <div class="media"><img src="specchio.png" alt="Elia davanti allo specchio con una giacca di jeans in mano" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>Elia allo specchio<br><small>immagine in arrivo</small></div>'"></div>
+          <div class="media"><img src="specchio.jpg" loading="lazy" alt="Elia davanti allo specchio con una giacca di jeans in mano" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>Elia allo specchio<br><small>immagine in arrivo</small></div>'"></div>
         </article>
 
         <article class="chapter reveal">
@@ -262,7 +279,7 @@
             <h3>Stessa maglia. Nuova foto.</h3>
             <p>Esco così. Quando arriva il momento della foto di gruppo, non mi nascondo.</p>
           </div>
-          <div class="media"><img src="arrivo-amici.png" alt="Elia arriva in piazza al tramonto e saluta gli amici che lo aspettano" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>Elia arriva dagli amici<br><small>immagine in arrivo</small></div>'"></div>
+          <div class="media"><img src="arrivo-amici.jpg" alt="Elia ride con gli amici seduti nel bagagliaio di un'auto al tramonto" loading="lazy" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>Elia arriva dagli amici<br><small>immagine in arrivo</small></div>'"></div>
         </article>
 
         <article class="chapter reveal">
@@ -272,7 +289,7 @@
             <h3>Mi sento a mio agio, me stesso e in buona compagnia</h3>
             <p>Pubblico la foto con <span class="tag">#LaRimetto</span>. Nessuno mi ha chiesto di cambiare: ho solo smesso di chiedermelo io.</p>
           </div>
-          <div class="media"><img src="mondo-straordinario.png" alt="Elia ride con gli amici mentre si scattano un selfie di gruppo al tramonto"></div>
+          <div class="media"><img src="conquista.jpg" alt="Elia ride con tre amici al tramonto; tutti indossano capi FOMO" loading="lazy"></div>
         </article>
       </div>
     </div>
@@ -282,7 +299,7 @@
   <section class="rimetto" id="larimetto">
     <div class="wrap">
       <div class="grid">
-        <div class="photo reveal"><img src="mondo-straordinario.png" alt="Un gruppo di amici sorridenti si scatta una foto al tramonto"></div>
+        <div class="photo reveal"><img src="arrivo-amici.jpg" alt="Un gruppo di amici con felpe, T-shirt e berretti FOMO ride al tramonto" loading="lazy"></div>
         <div class="reveal">
           <span class="eyebrow tag">#LaRimetto</span>
           <h2>Se mi sta bene, la rimetto.</h2>
@@ -297,6 +314,24 @@
         <div>Il tuo abbinamento qui<span class="tag">#LaRimetto</span></div>
         <div>Il tuo abbinamento qui<span class="tag">#LaRimetto</span></div>
         <div>Il tuo abbinamento qui<span class="tag">#LaRimetto</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- I capi -->
+  <section class="capi" id="i-capi">
+    <div class="wrap">
+      <span class="eyebrow reveal">I capi</span>
+      <h2 class="reveal">La prima collezione.</h2>
+      <p class="lead reveal">Linee essenziali in nero, grigio e bianco, con il logo FOMO grigio a lettere arrotondate. Fatti per stare bene con quello che hai già nell'armadio.</p>
+      <div class="banner reveal"><img src="unboxing.jpg" alt="Elia apre una scatola di cartone con il logo FOMO e tira fuori una felpa nera" loading="lazy"><span>Arriva così: in una scatola di cartone</span></div>
+      <div class="products">
+        <article class="product reveal"><img src="capo-tshirt-bianca.jpg" alt="T-shirt bianca FOMO appesa a una gruccia di legno" loading="lazy"><div><h3>T-shirt bianca</h3><p>Taglio ampio e logo piccolo sul petto. La maglia da rimettere ogni sabato.</p></div></article>
+        <article class="product reveal"><img src="capo-tshirt-nera.jpg" alt="T-shirt nera FOMO appesa a una gruccia di legno" loading="lazy"><div><h3>T-shirt nera</h3><p>Stesso taglio, versione scura: va con i jeans e con tutto il resto.</p></div></article>
+        <article class="product reveal"><img src="capo-felpa-bianca.jpg" alt="Felpa con cappuccio bianca FOMO con logo grande al centro" loading="lazy"><div><h3>Felpa con cappuccio bianca</h3><p>Logo grande al centro e tasca a marsupio, per le sere più fresche.</p></div></article>
+        <article class="product reveal"><img src="capo-felpa-nera.jpg" alt="Felpa con cappuccio nera FOMO appesa a una gruccia" loading="lazy"><div><h3>Felpa con cappuccio nera</h3><p>La felpa di sempre, con il logo grigio che si nota senza urlare.</p></div></article>
+        <article class="product reveal"><img src="capo-giacca-nera.jpg" alt="Giacca a vento nera FOMO con cappuccio e logo sul petto" loading="lazy"><div><h3>Giacca a vento nera</h3><p>Cappuccio, zip e tasche laterali. Da mettere sopra a tutto.</p></div></article>
+        <article class="product reveal"><img src="capo-berretto.jpg" alt="Berretto a coste grigio scuro con logo FOMO" loading="lazy"><div><h3>Berretto a coste</h3><p>Grigio scuro, con il logo in rilievo sul risvolto.</p></div></article>
       </div>
     </div>
   </section>
